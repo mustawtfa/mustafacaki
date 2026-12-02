@@ -248,19 +248,19 @@ function contact(copy) {
     </footer>`;
 }
 
-const head = `
+const head = (assets) => `
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="/assets/icon.png?v=2" type="image/png">
-  <link rel="stylesheet" href="/assets/fonts.css">
-  <link rel="stylesheet" href="/assets/site.css">`;
+  <link rel="stylesheet" href="${assets.fonts}">
+  <link rel="stylesheet" href="${assets.style}">`;
 
-export function render(lang, copy) {
+export function render(lang, copy, assets) {
   return `<!doctype html>
 <html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}>
-<head>${head}${metadata(lang, copy)}
+<head>${head(assets)}${metadata(lang, copy)}
   <link rel="preload" href="/assets/fonts/instrument-serif-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" src="/assets/site.js"></script>
+  <script type="module" src="${assets.script}"></script>
 </head>
 <body>
   ${header(lang, copy)}
@@ -277,10 +277,10 @@ export function render(lang, copy) {
 `;
 }
 
-export function renderNotFound(copy, englishCopy) {
+export function renderNotFound(copy, englishCopy, assets) {
   return `<!doctype html>
 <html lang="tr">
-<head>${head}
+<head>${head(assets)}
   <title>404 — Mustafa Çakı</title>
   <meta name="robots" content="noindex">
 </head>
