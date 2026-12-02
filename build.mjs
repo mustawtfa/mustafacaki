@@ -2,6 +2,7 @@ import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { content } from './src/content.mjs';
+import { localized } from './src/locales.mjs';
 import { origin, render, renderNotFound } from './src/page.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
@@ -24,7 +25,7 @@ for (const name of (await readdir(assetSource)).sort()) {
   }
 }
 
-for (const [language, copy] of Object.entries(content)) {
+for (const [language, copy] of Object.entries({ ...content, ...localized })) {
   const directory = join(output, copy.path);
   await mkdir(directory, { recursive: true });
   await writeFile(join(directory, 'index.html'), render(language, copy));
@@ -33,8 +34,7 @@ for (const [language, copy] of Object.entries(content)) {
 await writeFile(join(output, '404.html'), renderNotFound(content.tr, content.en));
 await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>${origin}/</loc></url>
-  <url><loc>${origin}/en/</loc></url>
+${Object.values({ ...content, ...localized }).map(({ path }) => `  <url><loc>${origin + path}</loc></url>`).join('\n')}
 </urlset>
 `);
 await writeFile(join(output, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
