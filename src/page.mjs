@@ -1,4 +1,4 @@
-import { profiles } from './content.mjs';
+import { languages, pathFor, profiles } from './content.mjs';
 
 export const origin = 'https://mustafacaki.com';
 
@@ -24,7 +24,6 @@ function sectionHeading({ label, heading, intro }, id) {
 
 function metadata(lang, copy) {
   const url = origin + copy.path;
-  const locale = lang === 'tr' ? 'tr_TR' : 'en_US';
   const identity = {
     '@context': 'https://schema.org',
     '@type': 'ProfilePage',
@@ -47,13 +46,12 @@ function metadata(lang, copy) {
   return `
   <title>${escape(copy.title)}</title>
   <meta name="description" content="${escape(copy.description)}">
-  <meta name="theme-color" content="#141310">
+  <meta name="theme-color" content="#08090b">
   <link rel="canonical" href="${url}">
-  <link rel="alternate" hreflang="tr" href="${origin}/">
-  <link rel="alternate" hreflang="en" href="${origin}/en/">
+  ${Object.keys(languages).map((code) => `<link rel="alternate" hreflang="${code}" href="${origin + pathFor(code)}">`).join('\n  ')}
   <link rel="alternate" hreflang="x-default" href="${origin}/">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="${locale}">
+  <meta property="og:locale" content="${new Intl.Locale(lang).maximize().baseName.replace(/-[A-Z][a-z]{3}/, '').replace('-', '_')}">
   <meta property="og:title" content="${escape(copy.title)}">
   <meta property="og:description" content="${escape(copy.description)}">
   <meta property="og:url" content="${url}">
@@ -65,22 +63,27 @@ function metadata(lang, copy) {
 }
 
 function header(lang, copy) {
-  const other = lang === 'tr' ? 'en' : 'tr';
-  const href = lang === 'tr' ? '/en/' : '/';
   return `
   <a class="skip" href="#main">${escape(copy.skip)}</a>
   <header class="masthead">
     <div class="progress-bar" aria-hidden="true"></div>
     <div class="shell nav-shell">
-      <a class="wordmark" href="${copy.path}" aria-label="MÇ Mustafa Çakı">
-        <span class="monogram" aria-hidden="true">M<span>Ç</span></span>
+      <a class="wordmark" href="${copy.path}" aria-label="M Mustafa Çakı">
+        <span class="monogram" aria-hidden="true">M</span>
         <span class="wordmark-name">Mustafa Çakı</span>
       </a>
       <nav id="site-nav" class="site-nav" aria-label="${escape(copy.navLabel)}">
         ${Object.entries(copy.nav).map(([id, label]) => `<a href="#${id}">${escape(label)}</a>`).join('')}
       </nav>
       <div class="nav-actions">
-        <a class="language" data-language href="${href}" hreflang="${other}" lang="${other}" aria-label="${other.toUpperCase()} ${copy.otherLanguage}">${other.toUpperCase()}${arrow('↗')}</a>
+        <details class="language-picker">
+          <summary class="language" aria-label="${escape(lang.toUpperCase() + ' · ' + copy.languageMenu)}">
+            <span>${lang.toUpperCase()}</span><span class="language-chevron" aria-hidden="true"></span>
+          </summary>
+          <ul class="language-list" aria-label="${escape(copy.languageMenu)}">
+            ${Object.entries(languages).map(([code, name]) => `<li><a data-language href="${pathFor(code)}" lang="${code}" hreflang="${code}" dir="auto"${code === lang ? ' aria-current="page"' : ''}>${escape(name)}</a></li>`).join('')}
+          </ul>
+        </details>
         <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="${escape(copy.menu)}" data-open-label="${escape(copy.menu)}" data-close-label="${escape(copy.closeMenu)}"><span></span><span></span></button>
       </div>
     </div>
@@ -95,8 +98,8 @@ function hero(copy) {
           <figure class="hero-art" aria-hidden="true">
             <div class="hero-art-inner">
               <picture>
-                <source media="(max-width: 700px)" srcset="/assets/wing-800.webp">
-                <img src="/assets/wing.webp" alt="" width="1440" height="960" fetchpriority="high">
+                <source media="(max-width: 800px)" srcset="/assets/orkhon-mobile.webp">
+                <img src="/assets/orkhon.webp" alt="" width="1440" height="960" fetchpriority="high">
               </picture>
             </div>
             <span class="frame-mark frame-mark-top"></span><span class="frame-mark frame-mark-bottom"></span>
@@ -132,7 +135,7 @@ function about(copy, lang) {
             ${a.paragraphs.map((paragraph) => `<p>${escape(paragraph)}</p>`).join('')}
             <p>${escape(a.turningPoint)}</p>
             <p class="statement">${escape(a.quote)}</p>
-            ${external(`https://www.vertexishere.com/${lang}/mustafa-caki`, a.bio)}
+            ${external(`https://www.vertexishere.com/${lang === 'tr' ? 'tr' : 'en'}/mustafa-caki`, a.bio)}
           </div>
         </div>
         <div class="milestones" data-reveal>
@@ -148,50 +151,31 @@ function about(copy, lang) {
 
 function work(copy) {
   const w = copy.work;
+  const products = ['Cortex', 'Ally', 'Mergen'];
   return `
     <section id="work" class="section dark" aria-labelledby="work-title">
       <div class="shell">
-        ${sectionHeading(w, 'work-title')}
-        <div class="projects">
-          <article class="project" data-reveal>
-            <div class="project-art vertex-art" aria-hidden="true">
-              <div class="project-grid"></div><div class="vertex-axis"></div>
-              <div class="brand-ring"></div>
-              <img src="/assets/vertex-logo.svg" alt="" width="126" height="126" loading="lazy">
-            </div>
-            <div class="project-body">
-              <div class="project-title"><h3>Vertex</h3><p class="eyebrow">${escape(w.vertexRole)}</p></div>
-              <p>${escape(w.vertexBody)}</p>
-              <div class="project-links">${external(profiles.vertex, w.visitVertex)}</div>
-            </div>
-          </article>
-          <article class="project" data-reveal>
-            <div class="project-art cortex-art" aria-hidden="true">
-              <div class="project-grid"></div><div class="cortex-orbits"></div>
-              <img src="/assets/cortex-logo.png" alt="" width="116" height="116" loading="lazy">
-            </div>
-            <div class="project-body">
-              <div class="project-title"><h3>Cortex</h3><p class="eyebrow">${escape(w.cortexRole)}</p></div>
-              <p>${escape(w.cortexBody)}</p>
-              <div class="project-links">
-                ${external(profiles.cortex, w.visitCortex)}
-                <div class="store-links" role="group" aria-label="${escape(w.downloadLinks)}">
-                  ${external(profiles.appStore, 'App Store', 'store-link')}
-                  ${external(profiles.play, 'Google Play', 'store-link')}
-                </div>
-              </div>
-            </div>
-          </article>
+        <div class="vertex-intro" data-reveal>
+          <img class="vertex-emblem" src="/assets/vertex-logo.svg" alt="" width="280" height="280" loading="lazy">
+          <div class="vertex-copy">
+            <p class="eyebrow vertex-role">${escape(copy.role)}</p>
+            <h2 id="work-title">${display(w.heading)}</h2>
+            <p class="vertex-description">${escape(w.vertexBody)}</p>
+            ${external(profiles.vertex, w.visitVertex)}
+          </div>
         </div>
-        <article class="early-project" data-reveal>
-          <h3>All Star</h3>
-          <p>${escape(w.allStar)}</p>
-          ${external(profiles.allStar, 'Google Play', 'store-link')}
-        </article>
-        <div class="figures" data-reveal>
-          <a class="figure-source" href="${profiles.pendik}" aria-label="${escape(w.statsSource)}">Cortex ${arrow()}</a>
-          <div><strong>100k+</strong><span>${escape(w.downloads)}</span></div>
-          <div><strong>190+</strong><span>${escape(w.countries)}</span></div>
+        <div class="product-list">
+          ${products.map((name, index) => {
+            const [category, description] = w.products[index];
+            return `<article class="product" data-reveal>
+              <a href="${profiles[name.toLowerCase()]}">
+                <p class="eyebrow">${escape(category)}</p>
+                <h3>${name}</h3>
+                <p class="product-description">${escape(description)}</p>
+                ${arrow()}
+              </a>
+            </article>`;
+          }).join('')}
         </div>
       </div>
     </section>`;
@@ -273,13 +257,13 @@ function contact(copy) {
 const head = `
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="/assets/icon.png" type="image/png">
+  <link rel="icon" href="/assets/icon.png?v=2" type="image/png">
   <link rel="stylesheet" href="/assets/fonts.css">
   <link rel="stylesheet" href="/assets/site.css">`;
 
 export function render(lang, copy) {
   return `<!doctype html>
-<html lang="${lang}">
+<html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}>
 <head>${head}${metadata(lang, copy)}
   <link rel="preload" href="/assets/fonts/instrument-serif-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script type="module" src="/assets/site.js"></script>
