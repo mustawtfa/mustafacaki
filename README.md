@@ -11,7 +11,7 @@ node build.mjs
 python3 -m http.server 4173 --directory dist
 ```
 
-Edit both languages in `src/content.mjs`. The shared page templates are in `src/page.mjs`, and styles, artwork and browser scripts are in `site/assets/`. Run the build again to see source changes. Do not commit `dist/`.
+Edit both languages in `src/content.mjs`. The shared page templates are in `src/page.mjs`, and styles and browser scripts are in `site/assets/`. Image and font files are stored in `asset-source/` and decoded during the build. Run the build again to see source changes. Do not commit `dist/`.
 
 ## Cloudflare Pages
 
