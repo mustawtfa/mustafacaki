@@ -3,33 +3,40 @@ const profiles = {
   github: 'https://github.com/mustawtfa',
   vertex: 'https://www.vertexishere.com/',
   cortex: 'https://cortexishere.com/',
-  play: 'https://play.google.com/store/apps/details?id=com.vertex.cortex',
-  appStore: 'https://apps.apple.com/tr/app/cortex-online-offline-ai/id6755621587',
+  ally: 'https://allyishere.com/',
+  mergen: 'https://mergenishere.com/',
   pendik: 'https://www.pendikgazetesi.com.tr/haber/pendikli-genclerin-teknoloji-girisimi-vertex-teknopark-istanbul-da-rekor-kirdi_33537/',
   tv: 'https://www.pendiklitv.com/vertex-ile-teknopark-istanbula-kabul-edilen-pendikli-genc-girisimcilerden-pendikli-tvye-ziyaret/',
   karaman: 'https://www.karamandan.com/haber/29189897/liselilerin-kurdugu-sirket-vertex-teknopark-istanbulda-rekor-kirdi',
-  allStar: 'https://play.google.com/store/apps/details?id=com.VertexGames.AllStar',
   talkTr: 'https://ozgurkon.org/2026/tr/speakers/g3nqst/',
   talkEn: 'https://ozgurkon.org/2026/speakers/g3nqst/',
 };
 
 export { profiles };
 
+export const languages = {
+  tr: 'Türkçe', en: 'English', az: 'Azərbaycanca', kk: 'Қазақша', ky: 'Кыргызча',
+  uz: 'Oʻzbekcha', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano',
+  pt: 'Português', ru: 'Русский', ar: 'العربية', ja: '日本語', ko: '한국어', zh: '简体中文',
+};
+
+export const pathFor = (lang) => lang === 'tr' ? '/' : `/${lang}/`;
+
 export const content = {
   tr: {
     path: '/',
     language: 'Türkçe',
-    otherLanguage: 'English',
+    languageMenu: 'Dil seç',
     title: 'Mustafa Çakı — Vertex Kurucu Ortağı ve CEO’su',
-    description: 'Mustafa Çakı’nın kişisel sitesi. Vertex, Cortex, nörobilim merakı, konuşmalar ve basında yer alan haberler.',
+    description: 'Mustafa Çakı’nın kişisel sitesi. Vertex, Cortex, Ally, Mergen, nörobilim merakı, konuşmalar ve basında yer alan haberler.',
     skip: 'İçeriğe geç',
     navLabel: 'Site menüsü',
-    nav: {about: 'Hakkımda', work: 'Çalışmalar', ideas: 'Fikirler', press: 'Basın', contact: 'İletişim'},
+    nav: {about: 'Hakkımda', work: 'Vertex', ideas: 'Fikirler', press: 'Basın', contact: 'İletişim'},
     menu: 'Menüyü aç',
     closeMenu: 'Menüyü kapat',
     role: 'Vertex Kurucu Ortağı ve CEO’su',
     heroLine: 'Türkiye’den dünyaya teknoloji üretiyorum.',
-    heroAction: 'Çalışmaları keşfet',
+    heroAction: 'Vertex’i keşfet',
     discover: 'Aşağı kaydır',
     place: 'İstanbul, Türkiye',
     about: {
@@ -52,19 +59,14 @@ export const content = {
       ],
     },
     work: {
-      label: 'Çalışmalar',
-      heading: ['Üzerinde çalıştığım', 'projeler'],
-      vertexRole: 'Kurucu Ortak ve CEO',
-      vertexBody: 'İstanbul’da bir oyun ekibi olarak başladık. Bugün Vertex’te uluslararası ölçekte teknoloji ürünleri geliştiriyoruz. 2026’da Teknopark İstanbul’un Cube Incubation programına katıldık.',
-      cortexRole: 'Kurucu Ortak',
-      cortexBody: 'Farklı yapay zekâ modellerini bir araya getiren, uyumlu cihazlarda internetsiz de çalışan bir uygulama.',
-      downloads: 'organik indirme',
-      countries: 'ülke',
-      statsSource: 'Cortex verilerinin kaynağı',
+      heading: ['Teknolojinin', 'Zirvesi'],
+      vertexBody: 'Vertex’i 2023’te İstanbul’da arkadaşlarımla kurduk. Oyun geliştirerek başladık. Bugün yapay zekâyı gündelik kullanıma taşıyan, sağlık verilerini anlaşılır kılan ve yeni yapay zekâ sistemlerine altyapı sağlayan ürünler geliştiriyoruz.',
       visitVertex: 'Vertex’i ziyaret et',
-      visitCortex: 'Cortex’i keşfet',
-      downloadLinks: 'Cortex uygulama mağazaları',
-      allStar: 'Vertex’te geliştirdiğimiz ilk oyunlardan biri. Google Play’de 10.000’i aşkın indirmeye ulaştı.',
+      products: [
+        ['Yapay zekâ platformu', 'Farklı yapay zekâ modellerini tek uygulamada buluşturuyor. Uyumlu cihazlarda internetsiz de çalışıyor.'],
+        ['Sağlık asistanı · Geliştirme aşamasında', 'Sağlık verilerini daha anlaşılır kılmayı ve kişisel sağlık takibini kolaylaştırmayı hedefliyor.'],
+        ['Yapay zekâ mimarisi · Geliştirme aşamasında', 'Veri işleme ve makine öğrenimi için tasarladığımız ölçeklenebilir mimari.'],
+      ],
     },
     ideas: {
       label: 'Fikirler',
@@ -99,17 +101,17 @@ export const content = {
   en: {
     path: '/en/',
     language: 'English',
-    otherLanguage: 'Türkçe',
+    languageMenu: 'Choose language',
     title: 'Mustafa Çakı — Vertex Co-Founder and CEO',
-    description: 'The personal site of Mustafa Çakı. Vertex, Cortex, interests in neuroscience, speaking, and selected press.',
+    description: 'The personal site of Mustafa Çakı. Vertex, Cortex, Ally, Mergen, interests in neuroscience, speaking, and selected press.',
     skip: 'Skip to content',
     navLabel: 'Site navigation',
-    nav: {about: 'About', work: 'Work', ideas: 'Ideas', press: 'Press', contact: 'Contact'},
+    nav: {about: 'About', work: 'Vertex', ideas: 'Ideas', press: 'Press', contact: 'Contact'},
     menu: 'Open menu',
     closeMenu: 'Close menu',
     role: 'Vertex Co-Founder and CEO',
     heroLine: 'Building technology in Türkiye for the world.',
-    heroAction: 'Explore my work',
+    heroAction: 'Explore Vertex',
     discover: 'Scroll to explore',
     place: 'Istanbul, Türkiye',
     about: {
@@ -132,19 +134,14 @@ export const content = {
       ],
     },
     work: {
-      label: 'Work',
-      heading: ['What I’ve been', 'building'],
-      vertexRole: 'Co-Founder and CEO',
-      vertexBody: 'We started as a game development team in Istanbul. Today, we build technology products at Vertex for an international audience. In 2026, we joined Teknopark Istanbul’s Cube Incubation programme.',
-      cortexRole: 'Co-Founder',
-      cortexBody: 'An app that brings different AI models together and runs offline on compatible devices.',
-      downloads: 'organic downloads',
-      countries: 'countries',
-      statsSource: 'Source for Cortex figures',
+      heading: ['The Peak of', 'Technology'],
+      vertexBody: 'My friends and I founded Vertex in Istanbul in 2023. We began by making games. Today, we build technology that brings AI into everyday use, makes health data easier to understand and provides infrastructure for new AI systems.',
       visitVertex: 'Visit Vertex',
-      visitCortex: 'Explore Cortex',
-      downloadLinks: 'Cortex app stores',
-      allStar: 'One of the first games we developed at Vertex. It has reached over 10,000 downloads on Google Play.',
+      products: [
+        ['AI platform', 'Brings different AI models together in one app and runs offline on compatible devices.'],
+        ['Health assistant · In development', 'Aims to make health data easier to understand and personal health easier to track.'],
+        ['AI architecture · In development', 'A scalable architecture we are designing for data processing and machine learning.'],
+      ],
     },
     ideas: {
       label: 'Ideas',
