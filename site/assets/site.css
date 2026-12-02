@@ -84,13 +84,14 @@ a:hover .arrow { transform: translate(.16em, -.12em); }
 }
 
 .masthead {
-  position: fixed;
+  position: absolute;
   z-index: 5;
   inset: 0 0 auto;
   color: var(--ivory);
   border-bottom: 1px solid transparent;
   transition: background-color .25s ease, border-color .25s ease, backdrop-filter .25s ease;
 }
+.enhanced .masthead { position: fixed; }
 .masthead[data-scrolled], .masthead:has(.site-nav[data-open]) {
   background: #080c16ee;
   border-color: #a4c7f22c;
