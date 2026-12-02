@@ -1,6 +1,7 @@
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
+import { dirname, extname, join } from 'node:path';
 import { content } from './src/content.mjs';
 import { localized } from './src/locales.mjs';
 import { origin, render, renderNotFound } from './src/page.mjs';
@@ -25,13 +26,29 @@ for (const name of (await readdir(assetSource)).sort()) {
   }
 }
 
+async function fingerprintAsset(filename) {
+  const bytes = await readFile(join(output, 'assets', filename));
+  const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 12);
+  const extension = extname(filename);
+  const versioned = `${filename.slice(0, -extension.length)}.${hash}${extension}`;
+  await writeFile(join(output, 'assets', versioned), bytes);
+  return `/assets/${versioned}`;
+}
+
+const [style, script, fonts] = await Promise.all([
+  fingerprintAsset('site.css'),
+  fingerprintAsset('site.js'),
+  fingerprintAsset('fonts.css'),
+]);
+const assets = { style, script, fonts };
+
 for (const [language, copy] of Object.entries({ ...content, ...localized })) {
   const directory = join(output, copy.path);
   await mkdir(directory, { recursive: true });
-  await writeFile(join(directory, 'index.html'), render(language, copy));
+  await writeFile(join(directory, 'index.html'), render(language, copy, assets));
 }
 
-await writeFile(join(output, '404.html'), renderNotFound(content.tr, content.en));
+await writeFile(join(output, '404.html'), renderNotFound(content.tr, content.en, assets));
 await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${Object.values({ ...content, ...localized }).map(({ path }) => `  <url><loc>${origin + path}</loc></url>`).join('\n')}
