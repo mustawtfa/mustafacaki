@@ -2,7 +2,7 @@ const page = document.documentElement;
 const header = document.querySelector('.masthead');
 const nav = document.querySelector('#site-nav');
 const menu = document.querySelector('.menu-toggle');
-const mobile = matchMedia('(max-width: 700px)');
+const mobile = matchMedia('(max-width: 800px)');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const hero = document.querySelector('.hero');
 const artwork = hero.querySelector('.hero-art-inner');
@@ -41,17 +41,27 @@ document.addEventListener('click', (event) => {
 mobile.addEventListener('change', () => toggleMenu(false));
 page.classList.add('enhanced');
 
-const language = document.querySelector('[data-language]');
-const languagePath = language.getAttribute('href');
+const languagePicker = document.querySelector('.language-picker');
+const languageLinks = [...languagePicker.querySelectorAll('[data-language]')];
 
 function updateLanguageLink() {
   const id = location.hash.slice(1);
   const section = sections.find((element) => element.id === id);
-  language.href = languagePath + (section ? location.hash : '');
+  for (const link of languageLinks) link.hash = section ? location.hash : '';
 }
 
 updateLanguageLink();
 addEventListener('hashchange', updateLanguageLink);
+
+languagePicker.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !languagePicker.open) return;
+  languagePicker.open = false;
+  languagePicker.querySelector('summary').focus();
+});
+
+document.addEventListener('click', (event) => {
+  if (!languagePicker.contains(event.target)) languagePicker.open = false;
+});
 
 let currentLink;
 let framePending = false;
@@ -64,7 +74,7 @@ function updateScrollState() {
   let nextLink;
 
   header.style.setProperty('--progress', maximum > 0 ? Math.min(scroll / maximum, 1) : 0);
-  artwork.style.setProperty('--art-shift', reducedMotion.matches ? '0px' : `${Math.min(scroll * .095, hero.offsetHeight * .065)}px`);
+  artwork.style.setProperty('--art-shift', reducedMotion.matches ? '0px' : `${Math.min(scroll * .075, hero.offsetHeight * .044)}px`);
 
   for (const [index, section] of sections.entries()) {
     if (section.getBoundingClientRect().top <= probe) nextLink = navLinks[index];
