@@ -2,11 +2,11 @@ import { content, pathFor, profiles } from './content.mjs';
 
 const translations = {
   az: {
-    interface: ['Dil seç', 'Məzmuna keç', 'Sayt menyusu', 'Haqqımda', 'Fikirlər', 'Mətbuat', 'Əlaqə', 'Menyunu aç', 'Menyunu bağla', 'Vertex-in həmtəsisçisi və baş direktoru', 'Türkiyədən dünya üçün texnologiya yaradıram.', 'Vertex-i kəşf et', 'Aşağı sürüşdür', 'İstanbul, Türkiyə', 'Mustafa Çakının portreti', 'Vertex-dəki tərcümeyi-halım', 'Dönüm nöqtələri'],
+    interface: ['Dil seç', 'Məzmuna keç', 'Sayt menyusu', 'Haqqımda', 'Fikirlər', 'Mətbuat', 'Əlaqə', 'Menyunu aç', 'Menyunu bağla', 'Vertex-in qurucusu', 'Türkiyədən dünya üçün texnologiya yaradıram.', 'Vertex-i kəşf et', 'Aşağı sürüşdür', 'İstanbul, Türkiyə', 'Mustafa Çakının portreti', 'Vertex-dəki tərcümeyi-halım', 'Dönüm nöqtələri'],
     about: [
       ['Niyə texnologiyanı', 'seçdim?'],
       'Atam müəllim idi. Uşaqlığım müxtəlif şəhərlərdə keçdi və insanların təhsilə və səhiyyəyə nə qədər fərqli şəraitdə çıxış əldə etdiyini gördüm. Texnologiyaya marağım həmin illərdə məqsəd qazandı.',
-      '2023-cü ildə dostlarımla Vertex-i qurduq. Oyun hazırlamaqla başladıq, sonra süni intellekti daha əlçatan etmək üçün çalışdıq. Bu gün Vertex-ə rəhbərlik edir və Cortex vasitəsilə bu ideyanı həyata keçirirəm.',
+      '2023-cü ildə Vertex-i qurdum. Dostlarımla oyun hazırlamaqla başladıq, sonra süni intellekti daha əlçatan etmək üçün çalışdıq. Bu gün Vertex-ə rəhbərlik edir və Cortex vasitəsilə bu ideyanı həyata keçirirəm.',
       'Teknopark liseyinə qəbul üçün iki balım çatmadı. Üç il sonra Vertex komandası ilə Teknopark İstanbula Cube Incubation proqramına qəbul olunmuş bir startap kimi qayıtdıq.',
       'İnsanların öz potensialını gerçəkləşdirə bildiyi bir dünya üçün çalışıram.',
     ],
@@ -18,7 +18,7 @@ const translations = {
     ],
     work: [
       ['Texnologiyanın', 'zirvəsi'],
-      'Vertex-i 2023-cü ildə İstanbulda dostlarımla qurduq. İlk işimiz oyunlar idi. İndi süni intellekti gündəlik həyata gətirən, sağlamlıq məlumatlarını aydınlaşdıran və yeni süni intellekt sistemlərini dəstəkləyən məhsullar hazırlayırıq.',
+      'Vertex-i 2023-cü ildə İstanbulda qurdum. Dostlarımla oyun hazırlamaqla başladıq. İndi süni intellekti gündəlik həyata gətirən, sağlamlıq məlumatlarını aydınlaşdıran və yeni süni intellekt sistemlərini dəstəkləyən məhsullar hazırlayırıq.',
       'Vertex saytına keç',
       ['Süni intellekt platforması', 'Fərqli Sİ modellərini bir tətbiqdə birləşdirir və uyğun cihazlarda internetsiz işləyir.'],
       ['Sağlamlıq köməkçisi · Hazırlanır', 'Sağlamlıq məlumatlarını anlamağı və şəxsi sağlamlığı izləməyi asanlaşdırmağı hədəfləyir.'],
@@ -38,11 +38,11 @@ const translations = {
     description: 'Mustafa Çakının şəxsi saytı. Vertex, Cortex, Ally, Mergen, neyroelm, çıxışlar və mətbuat.',
   },
   kk: {
-    interface: ['Тілді таңдау', 'Мазмұнға өту', 'Сайт мәзірі', 'Мен туралы', 'Ойлар', 'Баспасөз', 'Байланыс', 'Мәзірді ашу', 'Мәзірді жабу', 'Vertex компаниясының тең құрылтайшысы әрі бас директоры', 'Түркиядан әлем үшін технология жасаймын.', 'Vertex-пен танысу', 'Төмен айналдыру', 'Ыстанбұл, Түркия', 'Мұстафа Чакы портреті', 'Vertex-тегі өмірбаяным', 'Маңызды кезеңдер'],
+    interface: ['Тілді таңдау', 'Мазмұнға өту', 'Сайт мәзірі', 'Мен туралы', 'Ойлар', 'Баспасөз', 'Байланыс', 'Мәзірді ашу', 'Мәзірді жабу', 'Vertex компаниясының негізін қалаушы', 'Түркиядан әлем үшін технология жасаймын.', 'Vertex-пен танысу', 'Төмен айналдыру', 'Ыстанбұл, Түркия', 'Мұстафа Чакы портреті', 'Vertex-тегі өмірбаяным', 'Маңызды кезеңдер'],
     about: [
       ['Технологияны неге', 'таңдадым?'],
       'Әкем мұғалім болды. Балалық шағым әртүрлі қалаларда өтіп, адамдардың білім мен медицинаға қол жеткізу мүмкіндігі қаншалықты өзгеше екенін көрдім. Сол жылдар технологияға қызығушылығыма бағыт берді.',
-      '2023 жылы достарыммен Vertex компаниясын құрдық. Ойын жасаудан бастап, кейін жасанды интеллектіні қолжетімді етуге бет бұрдық. Қазір Vertex-ті басқарамын және Cortex арқылы осы идеяны іске асырамын.',
+      '2023 жылы Vertex компаниясын құрдым. Достарыммен ойын жасаудан бастап, кейін жасанды интеллектіні қолжетімді етуге бет бұрдық. Қазір Vertex-ті басқарамын және Cortex арқылы осы идеяны іске асырамын.',
       'Технопарк лицейіне түсуге екі ұпайым жетпеді. Үш жылдан кейін Vertex командасымен бірге Teknopark İstanbul-ға Cube Incubation бағдарламасына қабылданған стартап ретінде оралдық.',
       'Адамдар өз әлеуетін іске асыра алатын әлем құруға үлес қосқым келеді.',
     ],
@@ -54,7 +54,7 @@ const translations = {
     ],
     work: [
       ['Технология', 'шыңы'],
-      'Vertex-ті 2023 жылы Ыстанбұлда достарыммен құрдық. Алдымен ойын жасадық. Бүгінде ЖИ-ді күнделікті өмірге енгізетін, денсаулық деректерін түсінікті ететін және жаңа ЖИ жүйелеріне инфрақұрылым беретін өнімдер жасаймыз.',
+      'Vertex-ті 2023 жылы Ыстанбұлда құрдым. Достарыммен алдымен ойын жасадық. Бүгінде ЖИ-ді күнделікті өмірге енгізетін, денсаулық деректерін түсінікті ететін және жаңа ЖИ жүйелеріне инфрақұрылым беретін өнімдер жасаймыз.',
       'Vertex сайтына өту',
       ['Жасанды интеллект платформасы', 'Әртүрлі ЖИ үлгілерін бір қолданбаға біріктіреді. Үйлесімді құрылғыларда интернетсіз де жұмыс істейді.'],
       ['Денсаулық көмекшісі · Әзірленуде', 'Денсаулық деректерін түсінуді және жеке денсаулықты бақылауды жеңілдетуге бағытталған.'],
@@ -71,11 +71,11 @@ const translations = {
     description: 'Мұстафа Чакыдың жеке сайты. Vertex, Cortex, Ally, Mergen, нейроғылым, баяндамалар және баспасөз.',
   },
   ky: {
-    interface: ['Тил тандоо', 'Мазмунга өтүү', 'Сайт менюсу', 'Мен жөнүндө', 'Ойлор', 'Басма сөз', 'Байланыш', 'Менюну ачуу', 'Менюну жабуу', 'Vertex компаниясынын тең негиздөөчүсү жана башкы директору', 'Түркиядан дүйнө үчүн технология жасайм.', 'Vertex менен таанышуу', 'Төмөн жылдыруу', 'Стамбул, Түркия', 'Мустафа Чакынын портрети', 'Vertex сайтындагы өмүр баяным', 'Маанилүү учурлар'],
+    interface: ['Тил тандоо', 'Мазмунга өтүү', 'Сайт менюсу', 'Мен жөнүндө', 'Ойлор', 'Басма сөз', 'Байланыш', 'Менюну ачуу', 'Менюну жабуу', 'Vertex компаниясынын негиздөөчүсү', 'Түркиядан дүйнө үчүн технология жасайм.', 'Vertex менен таанышуу', 'Төмөн жылдыруу', 'Стамбул, Түркия', 'Мустафа Чакынын портрети', 'Vertex сайтындагы өмүр баяным', 'Маанилүү учурлар'],
     about: [
       ['Технологияны эмне үчүн', 'тандадым?'],
       'Атам мугалим болчу. Балалыгым ар кайсы шаарларда өтүп, адамдардын билим алууга жана медициналык жардамга жетүү мүмкүнчүлүгү канчалык ар башка экенин көрдүм. Ошол жылдар технологияга кызыгуумду максатка айлантты.',
-      '2023-жылы досторум менен Vertex компаниясын негиздедик. Оюн жасоодон баштап, андан соң жасалма интеллектти жеткиликтүү кылуунун үстүндө иштедик. Бүгүн Vertexти жетектеп, бул ойду Cortex аркылуу ишке ашырам.',
+      '2023-жылы Vertex компаниясын негиздедим. Досторум менен оюн жасоодон баштап, андан соң жасалма интеллектти жеткиликтүү кылуунун үстүндө иштедик. Бүгүн Vertexти жетектеп, бул ойду Cortex аркылуу ишке ашырам.',
       'Технопарк лицейине өтүүгө эки упай жетпей калган. Үч жылдан кийин Vertex командасы менен Teknopark İstanbulга Cube Incubation программасына кабыл алынган стартап катары кайтып келдик.',
       'Адамдар өз мүмкүнчүлүгүн толук ишке ашыра алган дүйнө үчүн иштейм.',
     ],
@@ -87,7 +87,7 @@ const translations = {
     ],
     work: [
       ['Технологиянын', 'чокусу'],
-      'Vertexти 2023-жылы Стамбулда досторум менен негиздедик. Алгач оюн жасачубуз. Азыр жасалма интеллектти күнүмдүк жашоого алып келген, саламаттык маалыматтарын түшүнүктүү кылган жана жаңы ЖИ системаларына негиз түзгөн өнүмдөрдү иштеп чыгабыз.',
+      'Vertexти 2023-жылы Стамбулда негиздедим. Досторум менен алгач оюн жасачубуз. Азыр жасалма интеллектти күнүмдүк жашоого алып келген, саламаттык маалыматтарын түшүнүктүү кылган жана жаңы ЖИ системаларына негиз түзгөн өнүмдөрдү иштеп чыгабыз.',
       'Vertex сайтына өтүү',
       ['Жасалма интеллект платформасы', 'Ар кандай ЖИ моделдерин бир колдонмого бириктирет. Шайкеш түзмөктөрдө интернетсиз да иштейт.'],
       ['Саламаттык жардамчысы · Иштелүүдө', 'Саламаттык маалыматтарын түшүнүүнү жана жеке саламаттыкты көзөмөлдөөнү жеңилдетүүнү көздөйт.'],
@@ -104,11 +104,11 @@ const translations = {
     description: 'Мустафа Чакынын жеке сайты. Vertex, Cortex, Ally, Mergen, нейроилим, баяндамалар жана басма сөз.',
   },
   uz: {
-    interface: ['Tilni tanlash', 'Mazmunga oʻtish', 'Sayt menyusi', 'Men haqimda', 'Gʻoyalar', 'Matbuot', 'Aloqa', 'Menyuni ochish', 'Menyuni yopish', 'Vertex hammuassisi va bosh direktori', 'Turkiyadan dunyo uchun texnologiya yarataman.', 'Vertex bilan tanishish', 'Pastga suring', 'Istanbul, Turkiya', 'Mustafa Chaqining portreti', 'Vertex saytidagi tarjimai holim', 'Muhim bosqichlar'],
+    interface: ['Tilni tanlash', 'Mazmunga oʻtish', 'Sayt menyusi', 'Men haqimda', 'Gʻoyalar', 'Matbuot', 'Aloqa', 'Menyuni ochish', 'Menyuni yopish', 'Vertex asoschisi', 'Turkiyadan dunyo uchun texnologiya yarataman.', 'Vertex bilan tanishish', 'Pastga suring', 'Istanbul, Turkiya', 'Mustafa Chaqining portreti', 'Vertex saytidagi tarjimai holim', 'Muhim bosqichlar'],
     about: [
       ['Nega texnologiyani', 'tanladim?'],
       'Otam oʻqituvchi edi. Bolaligim turli shaharlarda oʻtdi va odamlar taʼlim hamda tibbiy xizmatlardan qanchalik turlicha foydalana olishini koʻrdim. Oʻsha yillar texnologiyaga qiziqishimga yoʻnalish berdi.',
-      '2023-yilda doʻstlarim bilan Vertexni tuzdik. Avval oʻyinlar yaratdik, soʻng sunʼiy intellektni yanada qulay qilish ustida ishladik. Bugun Vertexni boshqaraman va bu gʻoyani Cortex orqali amalga oshiraman.',
+      '2023-yilda Vertexni tuzdim. Doʻstlarim bilan avval oʻyinlar yaratdik, soʻng sunʼiy intellektni yanada qulay qilish ustida ishladik. Bugun Vertexni boshqaraman va bu gʻoyani Cortex orqali amalga oshiraman.',
       'Texnopark litseyiga kirish uchun ikki ball yetmadi. Uch yildan keyin Vertex jamoasi bilan Teknopark İstanbulga Cube Incubation dasturiga qabul qilingan startap sifatida qaytdik.',
       'Odamlar oʻz salohiyatini roʻyobga chiqara oladigan dunyo uchun harakat qilaman.',
     ],
@@ -120,7 +120,7 @@ const translations = {
     ],
     work: [
       ['Texnologiya', 'choʻqqisi'],
-      'Vertexni 2023-yilda Istanbulda doʻstlarim bilan tuzdik. Ishni oʻyinlardan boshladik. Hozir sunʼiy intellektni kundalik hayotga olib kiradigan, sogʻliq maʼlumotlarini tushunarli qiladigan va yangi SI tizimlariga asos boʻladigan mahsulotlar yaratamiz.',
+      'Vertexni 2023-yilda Istanbulda tuzdim. Doʻstlarim bilan ishni oʻyinlardan boshladik. Hozir sunʼiy intellektni kundalik hayotga olib kiradigan, sogʻliq maʼlumotlarini tushunarli qiladigan va yangi SI tizimlariga asos boʻladigan mahsulotlar yaratamiz.',
       'Vertex saytiga oʻtish',
       ['Sunʼiy intellekt platformasi', 'Turli SI modellarini bitta ilovaga jamlaydi. Mos qurilmalarda internetsiz ham ishlaydi.'],
       ['Sogʻliq yordamchisi · Ishlanmoqda', 'Sogʻliq maʼlumotlarini tushunish va shaxsiy salomatlikni kuzatishni osonlashtirishga qaratilgan.'],
@@ -137,11 +137,11 @@ const translations = {
     description: 'Mustafa Chaqining shaxsiy sayti. Vertex, Cortex, Ally, Mergen, neyrofan, chiqishlar va matbuot.',
   },
   de: {
-    interface: ['Sprache wählen', 'Zum Inhalt', 'Seitennavigation', 'Über mich', 'Gedanken', 'Presse', 'Kontakt', 'Menü öffnen', 'Menü schließen', 'Mitgründer und CEO von Vertex', 'Ich entwickle in der Türkei Technologie für die Welt.', 'Vertex entdecken', 'Nach unten scrollen', 'Istanbul, Türkei', 'Porträt von Mustafa Çakı', 'Meine Biografie bei Vertex', 'Meilensteine'],
+    interface: ['Sprache wählen', 'Zum Inhalt', 'Seitennavigation', 'Über mich', 'Gedanken', 'Presse', 'Kontakt', 'Menü öffnen', 'Menü schließen', 'Gründer von Vertex', 'Ich entwickle in der Türkei Technologie für die Welt.', 'Vertex entdecken', 'Nach unten scrollen', 'Istanbul, Türkei', 'Porträt von Mustafa Çakı', 'Meine Biografie bei Vertex', 'Meilensteine'],
     about: [
       ['Warum ich mich für', 'Technologie entschieden habe'],
       'Mein Vater war Lehrer. In meiner Kindheit lebte ich in verschiedenen Städten und sah, wie unterschiedlich der Zugang zu Bildung und Gesundheitsversorgung sein kann. In diesen Jahren bekam meine Neugier auf Technik eine Richtung.',
-      '2023 gründete ich mit Freunden Vertex. Wir entwickelten zunächst Spiele und arbeiteten später daran, künstliche Intelligenz zugänglicher zu machen. Heute leite ich Vertex und setze diese Idee mit Cortex um.',
+      '2023 gründete ich Vertex. Mit Freunden entwickelte ich zunächst Spiele. Später arbeiteten wir daran, künstliche Intelligenz zugänglicher zu machen. Heute leite ich Vertex und setze diese Idee mit Cortex um.',
       'Für das Teknopark-Gymnasium fehlten mir zwei Punkte. Drei Jahre später kehrte ich mit dem Team von Vertex zum Teknopark Istanbul zurück, nachdem unser Start-up in Cube Incubation aufgenommen worden war.',
       'Ich möchte zu einer Welt beitragen, in der Menschen ihr Potenzial entfalten können.',
     ],
@@ -153,7 +153,7 @@ const translations = {
     ],
     work: [
       ['An der Spitze', 'der Technologie'],
-      'Ich habe Vertex 2023 mit Freunden in Istanbul gegründet. Wir begannen mit Spielen. Heute entwickeln wir Produkte, die KI in den Alltag bringen, Gesundheitsdaten verständlicher machen und Infrastruktur für neue KI-Systeme bereitstellen.',
+      'Ich habe Vertex 2023 in Istanbul gegründet. Mit Freunden begann ich, Spiele zu entwickeln. Heute entwickeln wir Produkte, die KI in den Alltag bringen, Gesundheitsdaten verständlicher machen und Infrastruktur für neue KI-Systeme bereitstellen.',
       'Vertex besuchen',
       ['KI-Plattform', 'Vereint verschiedene KI-Modelle in einer App. Auf kompatiblen Geräten funktioniert sie auch offline.'],
       ['Gesundheitsassistent · In Entwicklung', 'Soll Gesundheitsdaten verständlicher machen und die persönliche Gesundheitsbeobachtung erleichtern.'],
@@ -170,11 +170,11 @@ const translations = {
     description: 'Persönliche Website von Mustafa Çakı. Vertex, Cortex, Ally, Mergen, Neurowissenschaft, Vorträge und Presse.',
   },
   fr: {
-    interface: ['Choisir la langue', 'Aller au contenu', 'Navigation du site', 'À propos', 'Idées', 'Presse', 'Contact', 'Ouvrir le menu', 'Fermer le menu', 'Cofondateur et PDG de Vertex', 'Je crée en Turquie des technologies pour le monde entier.', 'Découvrir Vertex', 'Faire défiler', 'Istanbul, Turquie', 'Portrait de Mustafa Çakı', 'Ma biographie chez Vertex', 'Étapes clés'],
+    interface: ['Choisir la langue', 'Aller au contenu', 'Navigation du site', 'À propos', 'Idées', 'Presse', 'Contact', 'Ouvrir le menu', 'Fermer le menu', 'Fondateur de Vertex', 'Je crée en Turquie des technologies pour le monde entier.', 'Découvrir Vertex', 'Faire défiler', 'Istanbul, Turquie', 'Portrait de Mustafa Çakı', 'Ma biographie chez Vertex', 'Étapes clés'],
     about: [
       ['Pourquoi j’ai choisi', 'la technologie'],
       'Mon père était enseignant. Mon enfance s’est déroulée dans plusieurs villes, où j’ai vu combien l’accès à l’éducation et aux soins pouvait varier. Ces années ont donné un sens à ma curiosité pour la technologie.',
-      'En 2023, j’ai fondé Vertex avec des amis. Nous avons commencé par créer des jeux, puis travaillé à rendre l’intelligence artificielle plus accessible. Aujourd’hui, je dirige Vertex et je poursuis cette idée avec Cortex.',
+      'En 2023, j’ai fondé Vertex. Avec des amis, j’ai commencé par créer des jeux, puis nous avons travaillé à rendre l’intelligence artificielle plus accessible. Aujourd’hui, je dirige Vertex et je poursuis cette idée avec Cortex.',
       'Il m’a manqué deux points pour entrer au lycée Teknopark. Trois ans plus tard, l’équipe de Vertex et moi sommes revenus à Teknopark Istanbul après l’admission de notre entreprise à Cube Incubation.',
       'Je veux contribuer à un monde où chacun peut réaliser son potentiel.',
     ],
@@ -186,7 +186,7 @@ const translations = {
     ],
     work: [
       ['Au sommet', 'de la technologie'],
-      'J’ai fondé Vertex à Istanbul en 2023 avec des amis. Nous avons commencé par les jeux. Aujourd’hui, nous créons des produits qui intègrent l’IA au quotidien, clarifient les données de santé et fournissent une infrastructure aux nouveaux systèmes d’IA.',
+      'J’ai fondé Vertex à Istanbul en 2023. Avec des amis, j’ai commencé par les jeux. Aujourd’hui, nous créons des produits qui intègrent l’IA au quotidien, clarifient les données de santé et fournissent une infrastructure aux nouveaux systèmes d’IA.',
       'Visiter Vertex',
       ['Plateforme d’IA', 'Réunit différents modèles d’IA dans une application qui fonctionne aussi hors ligne sur les appareils compatibles.'],
       ['Assistant de santé · En développement', 'Vise à rendre les données de santé plus faciles à comprendre et à faciliter le suivi personnel.'],
@@ -203,11 +203,11 @@ const translations = {
     description: 'Site personnel de Mustafa Çakı. Vertex, Cortex, Ally, Mergen, neurosciences, conférences et presse.',
   },
   es: {
-    interface: ['Elegir idioma', 'Ir al contenido', 'Menú del sitio', 'Sobre mí', 'Ideas', 'Prensa', 'Contacto', 'Abrir menú', 'Cerrar menú', 'Cofundador y director ejecutivo de Vertex', 'Creo tecnología en Turquía para el mundo.', 'Explorar Vertex', 'Desplazarse hacia abajo', 'Estambul, Turquía', 'Retrato de Mustafa Çakı', 'Mi biografía en Vertex', 'Hitos'],
+    interface: ['Elegir idioma', 'Ir al contenido', 'Menú del sitio', 'Sobre mí', 'Ideas', 'Prensa', 'Contacto', 'Abrir menú', 'Cerrar menú', 'Fundador de Vertex', 'Creo tecnología en Turquía para el mundo.', 'Explorar Vertex', 'Desplazarse hacia abajo', 'Estambul, Turquía', 'Retrato de Mustafa Çakı', 'Mi biografía en Vertex', 'Hitos'],
     about: [
       ['Por qué elegí', 'la tecnología'],
       'Mi padre era maestro. Pasé la infancia en distintas ciudades y vi lo diferente que podía ser el acceso a la educación y a la atención médica. Esos años dieron rumbo a mi curiosidad por la tecnología.',
-      'En 2023 fundé Vertex con varios amigos. Empezamos haciendo juegos y después trabajamos para que la inteligencia artificial fuera más accesible. Hoy dirijo Vertex y desarrollo esa idea con Cortex.',
+      'En 2023 fundé Vertex. Empecé haciendo juegos con mis amigos. Después trabajamos para que la inteligencia artificial fuera más accesible. Hoy dirijo Vertex y desarrollo esa idea con Cortex.',
       'Me faltaron dos puntos para entrar en el instituto Teknopark. Tres años después, el equipo de Vertex y yo volvimos a Teknopark Estambul tras la admisión de nuestra empresa en Cube Incubation.',
       'Quiero contribuir a un mundo en el que las personas puedan desarrollar su potencial.',
     ],
@@ -219,7 +219,7 @@ const translations = {
     ],
     work: [
       ['La cima de', 'la tecnología'],
-      'Fundé Vertex con amigos en Estambul en 2023. Empezamos creando juegos. Hoy hacemos productos que acercan la IA al día a día, facilitan la comprensión de los datos de salud y ofrecen infraestructura para nuevos sistemas de IA.',
+      'Fundé Vertex en Estambul en 2023. Empecé creando juegos con mis amigos. Hoy hacemos productos que acercan la IA al día a día, facilitan la comprensión de los datos de salud y ofrecen infraestructura para nuevos sistemas de IA.',
       'Visitar Vertex',
       ['Plataforma de IA', 'Reúne distintos modelos de IA en una aplicación y funciona sin conexión en dispositivos compatibles.'],
       ['Asistente de salud · En desarrollo', 'Busca facilitar la comprensión de los datos de salud y el seguimiento de la salud personal.'],
@@ -236,11 +236,11 @@ const translations = {
     description: 'Sitio personal de Mustafa Çakı. Vertex, Cortex, Ally, Mergen, neurociencia, charlas y prensa.',
   },
   it: {
-    interface: ['Scegli la lingua', 'Vai al contenuto', 'Menu del sito', 'Chi sono', 'Idee', 'Stampa', 'Contatti', 'Apri il menu', 'Chiudi il menu', 'Cofondatore e CEO di Vertex', 'Sviluppo tecnologia in Turchia per il mondo.', 'Scopri Vertex', 'Scorri verso il basso', 'Istanbul, Turchia', 'Ritratto di Mustafa Çakı', 'La mia biografia su Vertex', 'Tappe principali'],
+    interface: ['Scegli la lingua', 'Vai al contenuto', 'Menu del sito', 'Chi sono', 'Idee', 'Stampa', 'Contatti', 'Apri il menu', 'Chiudi il menu', 'Fondatore di Vertex', 'Sviluppo tecnologia in Turchia per il mondo.', 'Scopri Vertex', 'Scorri verso il basso', 'Istanbul, Turchia', 'Ritratto di Mustafa Çakı', 'La mia biografia su Vertex', 'Tappe principali'],
     about: [
       ['Perché ho scelto', 'la tecnologia'],
       'Mio padre era insegnante. Ho trascorso l’infanzia in città diverse, dove ho visto quanto potesse variare l’accesso all’istruzione e alla sanità. In quegli anni la mia curiosità per la tecnologia ha trovato una direzione.',
-      'Nel 2023 ho fondato Vertex con alcuni amici. Abbiamo iniziato creando videogiochi, poi abbiamo lavorato per rendere l’IA più accessibile. Oggi dirigo Vertex e porto avanti quell’idea con Cortex.',
+      'Nel 2023 ho fondato Vertex. Con alcuni amici ho iniziato creando videogiochi, poi abbiamo lavorato per rendere l’IA più accessibile. Oggi dirigo Vertex e porto avanti quell’idea con Cortex.',
       'Mi sono mancati due punti per entrare al liceo Teknopark. Tre anni dopo, io e il team di Vertex siamo tornati a Teknopark Istanbul dopo l’ammissione a Cube Incubation.',
       'Voglio contribuire a un mondo in cui le persone possano realizzare il proprio potenziale.',
     ],
@@ -252,7 +252,7 @@ const translations = {
     ],
     work: [
       ['Al vertice', 'della tecnologia'],
-      'Ho fondato Vertex con alcuni amici a Istanbul nel 2023. Abbiamo iniziato con i giochi. Oggi sviluppiamo prodotti che portano l’IA nella vita quotidiana, rendono comprensibili i dati sanitari e forniscono infrastrutture per nuovi sistemi di IA.',
+      'Ho fondato Vertex a Istanbul nel 2023. Con alcuni amici ho iniziato a creare giochi. Oggi sviluppiamo prodotti che portano l’IA nella vita quotidiana, rendono comprensibili i dati sanitari e forniscono infrastrutture per nuovi sistemi di IA.',
       'Visita Vertex',
       ['Piattaforma di IA', 'Riunisce diversi modelli di IA in un’app e funziona offline sui dispositivi compatibili.'],
       ['Assistente per la salute · In sviluppo', 'Mira a rendere più comprensibili i dati sanitari e a facilitare il monitoraggio personale.'],
@@ -269,11 +269,11 @@ const translations = {
     description: 'Sito personale di Mustafa Çakı. Vertex, Cortex, Ally, Mergen, neuroscienze, interventi e stampa.',
   },
   pt: {
-    interface: ['Escolher idioma', 'Ir para o conteúdo', 'Menu do site', 'Sobre mim', 'Ideias', 'Imprensa', 'Contato', 'Abrir menu', 'Fechar menu', 'Cofundador e CEO da Vertex', 'Crio tecnologia na Turquia para o mundo.', 'Conheça a Vertex', 'Role para baixo', 'Istambul, Turquia', 'Retrato de Mustafa Çakı', 'Minha biografia na Vertex', 'Marcos'],
+    interface: ['Escolher idioma', 'Ir para o conteúdo', 'Menu do site', 'Sobre mim', 'Ideias', 'Imprensa', 'Contato', 'Abrir menu', 'Fechar menu', 'Fundador da Vertex', 'Crio tecnologia na Turquia para o mundo.', 'Conheça a Vertex', 'Role para baixo', 'Istambul, Turquia', 'Retrato de Mustafa Çakı', 'Minha biografia na Vertex', 'Marcos'],
     about: [
       ['Por que escolhi', 'a tecnologia'],
       'Meu pai era professor. Passei a infância em cidades diferentes e vi como o acesso à educação e à saúde podia variar. Esses anos deram rumo à minha curiosidade pela tecnologia.',
-      'Em 2023, fundei a Vertex com amigos. Começamos criando jogos e depois trabalhamos para tornar a inteligência artificial mais acessível. Hoje lidero a Vertex e desenvolvo essa ideia com o Cortex.',
+      'Em 2023, fundei a Vertex. Comecei criando jogos com amigos. Depois trabalhamos para tornar a inteligência artificial mais acessível. Hoje lidero a Vertex e desenvolvo essa ideia com o Cortex.',
       'Faltaram dois pontos para eu entrar no colégio Teknopark. Três anos depois, voltei com a equipe da Vertex ao Teknopark Istanbul após nossa admissão no Cube Incubation.',
       'Quero ajudar a construir um mundo onde as pessoas possam realizar seu potencial.',
     ],
@@ -285,7 +285,7 @@ const translations = {
     ],
     work: [
       ['O ápice da', 'tecnologia'],
-      'Fundei a Vertex com amigos em Istambul em 2023. Começamos com jogos. Hoje criamos produtos que levam IA ao cotidiano, tornam dados de saúde mais compreensíveis e oferecem infraestrutura para novos sistemas de IA.',
+      'Fundei a Vertex em Istambul em 2023. Comecei criando jogos com amigos. Hoje criamos produtos que levam IA ao cotidiano, tornam dados de saúde mais compreensíveis e oferecem infraestrutura para novos sistemas de IA.',
       'Visitar a Vertex',
       ['Plataforma de IA', 'Reúne modelos de IA em um aplicativo que também funciona offline em dispositivos compatíveis.'],
       ['Assistente de saúde · Em desenvolvimento', 'Busca facilitar a compreensão dos dados de saúde e o acompanhamento da saúde pessoal.'],
@@ -302,11 +302,11 @@ const translations = {
     description: 'Site pessoal de Mustafa Çakı. Vertex, Cortex, Ally, Mergen, neurociência, palestras e imprensa.',
   },
   ru: {
-    interface: ['Выбрать язык', 'Перейти к содержанию', 'Меню сайта', 'Обо мне', 'Идеи', 'Пресса', 'Связь', 'Открыть меню', 'Закрыть меню', 'Сооснователь и генеральный директор Vertex', 'Создаю технологии в Турции для всего мира.', 'Узнать о Vertex', 'Прокрутить вниз', 'Стамбул, Турция', 'Портрет Мустафы Чакы', 'Моя биография на сайте Vertex', 'Важные этапы'],
+    interface: ['Выбрать язык', 'Перейти к содержанию', 'Меню сайта', 'Обо мне', 'Идеи', 'Пресса', 'Связь', 'Открыть меню', 'Закрыть меню', 'Основатель Vertex', 'Создаю технологии в Турции для всего мира.', 'Узнать о Vertex', 'Прокрутить вниз', 'Стамбул, Турция', 'Портрет Мустафы Чакы', 'Моя биография на сайте Vertex', 'Важные этапы'],
     about: [
       ['Почему я выбрал', 'технологии'],
       'Мой отец был учителем. В детстве я жил в разных городах и видел, насколько разным бывает доступ к образованию и медицинской помощи. В те годы мой интерес к технологиям обрёл цель.',
-      'В 2023 году мы с друзьями основали Vertex. Начали с разработки игр, а затем занялись доступностью искусственного интеллекта. Сегодня я руковожу Vertex и воплощаю эту идею в Cortex.',
+      'В 2023 году я основал Vertex. Мы с друзьями начали с разработки игр, а затем занялись доступностью искусственного интеллекта. Сегодня я руковожу Vertex и воплощаю эту идею в Cortex.',
       'Мне не хватило двух баллов для поступления в лицей Teknopark. Через три года мы с командой Vertex вернулись в Teknopark Istanbul после того, как наш стартап приняли в программу Cube Incubation.',
       'Хочу помочь создать мир, в котором люди могут раскрыть свой потенциал.',
     ],
@@ -318,7 +318,7 @@ const translations = {
     ],
     work: [
       ['Вершина', 'технологий'],
-      'Мы с друзьями основали Vertex в Стамбуле в 2023 году. Начали с игр. Сейчас создаём продукты, которые внедряют ИИ в повседневную жизнь, помогают понимать данные о здоровье и дают инфраструктуру новым системам ИИ.',
+      'Я основал Vertex в Стамбуле в 2023 году. Мы с друзьями начали с игр. Сейчас создаём продукты, которые внедряют ИИ в повседневную жизнь, помогают понимать данные о здоровье и дают инфраструктуру новым системам ИИ.',
       'На сайт Vertex',
       ['Платформа ИИ', 'Объединяет разные модели ИИ в одном приложении и работает без интернета на совместимых устройствах.'],
       ['Помощник по здоровью · В разработке', 'Призван сделать данные о здоровье понятнее и облегчить наблюдение за своим состоянием.'],
@@ -335,11 +335,11 @@ const translations = {
     description: 'Личный сайт Мустафы Чакы. Vertex, Cortex, Ally, Mergen, нейронаука, выступления и пресса.',
   },
   ar: {
-    interface: ['اختر اللغة', 'انتقل إلى المحتوى', 'قائمة الموقع', 'نبذة عني', 'أفكار', 'الصحافة', 'تواصل', 'افتح القائمة', 'أغلق القائمة', 'الشريك المؤسس والرئيس التنفيذي لشركة Vertex', 'أطوّر التكنولوجيا في تركيا للعالم.', 'اكتشف Vertex', 'مرّر إلى أسفل', 'إسطنبول، تركيا', 'صورة لمصطفى تشاكي', 'سيرتي على موقع Vertex', 'محطات بارزة'],
+    interface: ['اختر اللغة', 'انتقل إلى المحتوى', 'قائمة الموقع', 'نبذة عني', 'أفكار', 'الصحافة', 'تواصل', 'افتح القائمة', 'أغلق القائمة', 'مؤسس Vertex', 'أطوّر التكنولوجيا في تركيا للعالم.', 'اكتشف Vertex', 'مرّر إلى أسفل', 'إسطنبول، تركيا', 'صورة لمصطفى تشاكي', 'سيرتي على موقع Vertex', 'محطات بارزة'],
     about: [
       ['لماذا اخترت', 'التكنولوجيا؟'],
       'كان والدي معلماً. قضيت طفولتي في مدن مختلفة ورأيت كيف يتفاوت الوصول إلى التعليم والرعاية الصحية. في تلك السنوات اتخذ فضولي تجاه التكنولوجيا اتجاهاً واضحاً.',
-      'أسست Vertex مع أصدقائي عام 2023. بدأنا بتطوير الألعاب ثم عملنا على جعل الذكاء الاصطناعي أكثر إتاحة. أقود Vertex اليوم وأعمل على تحقيق هذه الفكرة من خلال Cortex.',
+      'أسست Vertex عام 2023. بدأت مع أصدقائي بتطوير الألعاب ثم عملنا على جعل الذكاء الاصطناعي أكثر إتاحة. أقود Vertex اليوم وأعمل على تحقيق هذه الفكرة من خلال Cortex.',
       'كانت تفصلني نقطتان عن القبول في ثانوية Teknopark. بعد ثلاث سنوات عدت مع فريق Vertex إلى Teknopark Istanbul بعدما قُبلت شركتنا الناشئة في برنامج Cube Incubation.',
       'أريد المساهمة في بناء عالم يستطيع فيه الناس تحقيق إمكاناتهم.',
     ],
@@ -351,7 +351,7 @@ const translations = {
     ],
     work: [
       ['في قمة', 'التكنولوجيا'],
-      'أسست Vertex مع أصدقائي في إسطنبول عام 2023. بدأنا بالألعاب. واليوم نطوّر منتجات تجعل الذكاء الاصطناعي جزءاً من الحياة اليومية وتسهّل فهم البيانات الصحية وتوفر بنية تحتية لأنظمة ذكاء اصطناعي جديدة.',
+      'أسست Vertex في إسطنبول عام 2023. بدأت مع أصدقائي بتطوير الألعاب. واليوم نطوّر منتجات تجعل الذكاء الاصطناعي جزءاً من الحياة اليومية وتسهّل فهم البيانات الصحية وتوفر بنية تحتية لأنظمة ذكاء اصطناعي جديدة.',
       'زيارة موقع Vertex',
       ['منصة للذكاء الاصطناعي', 'تجمع نماذج مختلفة في تطبيق واحد يعمل من دون إنترنت على الأجهزة المتوافقة.'],
       ['مساعد صحي · قيد التطوير', 'يهدف إلى تبسيط البيانات الصحية وتسهيل متابعة الصحة الشخصية.'],
@@ -368,11 +368,11 @@ const translations = {
     description: 'الموقع الشخصي لمصطفى تشاكي. Vertex وCortex وAlly وMergen وعلم الأعصاب والمداخلات والصحافة.',
   },
   ja: {
-    interface: ['言語を選ぶ', '本文へ移動', 'サイトメニュー', '自己紹介', '考えていること', 'メディア', 'お問い合わせ', 'メニューを開く', 'メニューを閉じる', 'Vertex 共同創業者兼 CEO', 'トルコから世界に向けて技術をつくっています。', 'Vertex を見る', '下にスクロール', 'トルコ、イスタンブール', 'ムスタファ・チャクの肖像', 'Vertex でのプロフィール', 'これまでの歩み'],
+    interface: ['言語を選ぶ', '本文へ移動', 'サイトメニュー', '自己紹介', '考えていること', 'メディア', 'お問い合わせ', 'メニューを開く', 'メニューを閉じる', 'Vertex 創業者', 'トルコから世界に向けて技術をつくっています。', 'Vertex を見る', '下にスクロール', 'トルコ、イスタンブール', 'ムスタファ・チャクの肖像', 'Vertex でのプロフィール', 'これまでの歩み'],
     about: [
       ['なぜ技術を', '選んだのか'],
       '父は教師でした。子どものころにさまざまな街で暮らし、教育や医療へのアクセスが人によって大きく異なることを目の当たりにしました。その経験が、技術への好奇心に方向を与えてくれました。',
-      '2023年、友人たちと Vertex を創業しました。最初はゲームを開発し、その後は人工知能をもっと身近にすることに取り組みました。現在は Vertex を率い、Cortex でその考えを形にしています。',
+      '2023年に Vertex を創業しました。最初は友人たちとゲームを開発し、その後は人工知能をもっと身近にすることに取り組みました。現在は Vertex を率い、Cortex でその考えを形にしています。',
       'Teknopark 高校の合格点には2点足りませんでした。3年後、私たちのスタートアップが Cube Incubation に採択され、Vertex の仲間と Teknopark Istanbul に戻りました。',
       '一人ひとりが自分の可能性を伸ばせる世界づくりに貢献したいと考えています。',
     ],
@@ -384,7 +384,7 @@ const translations = {
     ],
     work: [
       ['テクノロジーの', '頂点へ'],
-      '2023年にイスタンブールで友人たちと Vertex を創業しました。出発点はゲーム開発です。現在は AI を日常に取り入れ、健康データを分かりやすくし、新しい AI システムの基盤となる製品を開発しています。',
+      '2023年にイスタンブールで Vertex を創業しました。出発点は友人たちとのゲーム開発です。現在は AI を日常に取り入れ、健康データを分かりやすくし、新しい AI システムの基盤となる製品を開発しています。',
       'Vertex のサイトへ',
       ['AI プラットフォーム', 'さまざまな AI モデルを一つのアプリに集約。対応端末ではオフラインでも動作します。'],
       ['健康アシスタント · 開発中', '健康データを理解しやすくし、自分の健康状態を把握しやすくすることを目指します。'],
@@ -401,11 +401,11 @@ const translations = {
     description: 'ムスタファ・チャクの個人サイト。Vertex、Cortex、Ally、Mergen、神経科学、登壇、メディア掲載。',
   },
   ko: {
-    interface: ['언어 선택', '본문으로 이동', '사이트 메뉴', '소개', '생각', '언론', '연락처', '메뉴 열기', '메뉴 닫기', 'Vertex 공동 창업자 및 CEO', '튀르키예에서 세계를 위한 기술을 만듭니다.', 'Vertex 살펴보기', '아래로 스크롤', '이스탄불, 튀르키예', '무스타파 차크의 초상', 'Vertex의 내 소개', '주요 이정표'],
+    interface: ['언어 선택', '본문으로 이동', '사이트 메뉴', '소개', '생각', '언론', '연락처', '메뉴 열기', '메뉴 닫기', 'Vertex 창업자', '튀르키예에서 세계를 위한 기술을 만듭니다.', 'Vertex 살펴보기', '아래로 스크롤', '이스탄불, 튀르키예', '무스타파 차크의 초상', 'Vertex의 내 소개', '주요 이정표'],
     about: [
       ['내가 기술을', '선택한 이유'],
       '아버지는 교사였습니다. 어린 시절 여러 도시에서 살면서 교육과 의료를 이용할 수 있는 여건이 사람마다 얼마나 다른지 보았습니다. 그 경험이 기술에 대한 호기심에 방향을 주었습니다.',
-      '2023년 친구들과 Vertex를 창업했습니다. 게임 개발로 시작했고, 이후 인공지능의 접근성을 높이는 데 힘썼습니다. 지금은 Vertex를 이끌며 Cortex를 통해 그 생각을 실현하고 있습니다.',
+      '2023년 Vertex를 창업했습니다. 친구들과 게임 개발로 시작했고, 이후 인공지능의 접근성을 높이는 데 힘썼습니다. 지금은 Vertex를 이끌며 Cortex를 통해 그 생각을 실현하고 있습니다.',
       'Teknopark 고등학교에 들어가기에는 2점이 부족했습니다. 3년 뒤 스타트업이 Cube Incubation에 선정되면서 Vertex 팀과 함께 Teknopark Istanbul에 돌아왔습니다.',
       '사람들이 자신의 잠재력을 실현할 수 있는 세상을 만드는 데 기여하고 싶습니다.',
     ],
@@ -417,7 +417,7 @@ const translations = {
     ],
     work: [
       ['기술의', '정점'],
-      '2023년 이스탄불에서 친구들과 Vertex를 창업했습니다. 시작은 게임이었습니다. 지금은 AI를 일상에 가져오고 건강 데이터를 쉽게 이해하게 하며 새 AI 시스템의 기반이 되는 제품을 만듭니다.',
+      '2023년 이스탄불에서 Vertex를 창업했습니다. 친구들과 게임 개발로 시작했습니다. 지금은 AI를 일상에 가져오고 건강 데이터를 쉽게 이해하게 하며 새 AI 시스템의 기반이 되는 제품을 만듭니다.',
       'Vertex 방문하기',
       ['AI 플랫폼', '여러 AI 모델을 하나의 앱에 모았습니다. 호환 기기에서는 오프라인으로도 작동합니다.'],
       ['건강 도우미 · 개발 중', '건강 데이터를 이해하고 개인의 건강 상태를 추적하기 쉽게 하는 것을 목표로 합니다.'],
@@ -434,11 +434,11 @@ const translations = {
     description: '무스타파 차크의 개인 사이트. Vertex, Cortex, Ally, Mergen, 신경과학, 발표와 언론 보도.',
   },
   zh: {
-    interface: ['选择语言', '跳转至正文', '网站导航', '关于我', '思考', '媒体', '联系', '打开菜单', '关闭菜单', 'Vertex 联合创始人兼首席执行官', '我在土耳其为世界开发技术。', '了解 Vertex', '向下滚动', '土耳其，伊斯坦布尔', '穆斯塔法·恰克的肖像', '我在 Vertex 的个人简介', '重要历程'],
+    interface: ['选择语言', '跳转至正文', '网站导航', '关于我', '思考', '媒体', '联系', '打开菜单', '关闭菜单', 'Vertex 创始人', '我在土耳其为世界开发技术。', '了解 Vertex', '向下滚动', '土耳其，伊斯坦布尔', '穆斯塔法·恰克的肖像', '我在 Vertex 的个人简介', '重要历程'],
     about: [
       ['我为何选择', '投身科技'],
       '父亲是一名教师。童年时期我在不同城市生活，看到人们获得教育和医疗服务的机会有多么不同。那些经历让我对科技的好奇找到了方向。',
-      '2023 年，我和朋友共同创立了 Vertex。我们从开发游戏起步，后来致力于让人工智能更容易使用。如今我领导 Vertex，并通过 Cortex 实现这个想法。',
+      '2023 年，我创立了 Vertex。我和朋友从开发游戏起步，后来致力于让人工智能更容易使用。如今我领导 Vertex，并通过 Cortex 实现这个想法。',
       '当年我离 Teknopark 高中的录取线差两分。三年后，我们的初创公司入选 Cube Incubation，我和 Vertex 团队回到了 Teknopark Istanbul。',
       '我希望帮助建设一个人人都能发挥自身潜能的世界。',
     ],
@@ -450,7 +450,7 @@ const translations = {
     ],
     work: [
       ['迈向科技', '之巅'],
-      '2023 年，我与朋友在伊斯坦布尔创立了 Vertex。我们从游戏起步。如今，我们开发把人工智能带入日常生活、让健康数据更易理解并为新一代人工智能系统提供基础设施的产品。',
+      '2023 年，我在伊斯坦布尔创立了 Vertex。我和朋友从开发游戏起步。如今，我们开发把人工智能带入日常生活、让健康数据更易理解并为新一代人工智能系统提供基础设施的产品。',
       '访问 Vertex',
       ['人工智能平台', '将不同的人工智能模型汇集到同一款应用中，也可在兼容设备上离线运行。'],
       ['健康助手 · 开发中', '旨在让健康数据更易理解，并简化个人健康跟踪。'],

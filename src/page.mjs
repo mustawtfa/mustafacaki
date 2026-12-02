@@ -75,17 +75,12 @@ function header(lang, copy) {
       <nav id="site-nav" class="site-nav" aria-label="${escape(copy.navLabel)}">
         ${Object.entries(copy.nav).map(([id, label]) => `<a href="#${id}">${escape(label)}</a>`).join('')}
       </nav>
-      <div class="nav-actions">
-        <details class="language-picker">
-          <summary class="language" aria-label="${escape(lang.toUpperCase() + ' · ' + copy.languageMenu)}">
-            <span>${lang.toUpperCase()}</span><span class="language-chevron" aria-hidden="true"></span>
-          </summary>
-          <ul class="language-list" aria-label="${escape(copy.languageMenu)}">
-            ${Object.entries(languages).map(([code, name]) => `<li><a data-language href="${pathFor(code)}" lang="${code}" hreflang="${code}" dir="auto"${code === lang ? ' aria-current="page"' : ''}>${escape(name)}</a></li>`).join('')}
-          </ul>
-        </details>
-        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="${escape(copy.menu)}" data-open-label="${escape(copy.menu)}" data-close-label="${escape(copy.closeMenu)}"><span></span><span></span></button>
-      </div>
+      <nav class="language-nav" aria-label="${escape(copy.languageMenu)}">
+        <ul class="language-list">
+          ${Object.entries(languages).map(([code, name]) => `<li><a data-language href="${pathFor(code)}" lang="${code}" hreflang="${code}" dir="auto"${code === lang ? ' aria-current="page"' : ''}>${escape(name)}</a></li>`).join('')}
+        </ul>
+      </nav>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="${escape(copy.menu)}" data-open-label="${escape(copy.menu)}" data-close-label="${escape(copy.closeMenu)}"><span></span><span></span></button>
     </div>
   </header>`;
 }
@@ -93,27 +88,26 @@ function header(lang, copy) {
 function hero(copy) {
   return `
     <section class="hero" id="top" aria-labelledby="name">
-      <div class="shell hero-shell">
-        <div class="hero-main">
-          <figure class="hero-art" aria-hidden="true">
-            <div class="hero-art-inner">
-              <picture>
-                <source media="(max-width: 800px)" srcset="/assets/orkhon-mobile.webp">
-                <img src="/assets/orkhon.webp" alt="" width="1440" height="960" fetchpriority="high">
-              </picture>
-            </div>
-            <span class="frame-mark frame-mark-top"></span><span class="frame-mark frame-mark-bottom"></span>
-          </figure>
-          <div class="hero-copy">
-            <p class="eyebrow hero-role">${escape(copy.role)}</p>
-            <h1 id="name"><span>Mustafa</span> <em>Çakı<span>.</span></em></h1>
-            <p class="hero-line">${escape(copy.heroLine)}</p>
-            <a class="hero-link" href="#work">${escape(copy.heroAction)}${arrow('↘')}</a>
-          </div>
+      <div class="hero-stage">
+        <div class="hero-art" aria-hidden="true">
+          <picture>
+            <source media="(max-width: 800px)" srcset="/assets/orkhon-mobile.webp">
+            <img src="/assets/orkhon.webp" alt="" width="1440" height="960" fetchpriority="high">
+          </picture>
         </div>
-        <div class="hero-bottom">
-          <a href="#about" class="eyebrow scroll-link"><span class="scroll-glyph" aria-hidden="true">↓</span>${escape(copy.discover)}</a>
-          <span class="eyebrow location">${escape(copy.place)}</span>
+        <div class="shell hero-shell">
+          <div class="hero-main">
+            <div class="hero-copy">
+              <p class="eyebrow hero-role">${escape(copy.role)}</p>
+              <h1 id="name" lang="tr"><span>Mustafa</span> <em>Çakı<span>.</span></em></h1>
+              <a class="hero-link" href="#work">${escape(copy.heroAction)}${arrow('↘')}</a>
+            </div>
+            <p class="hero-line">${escape(copy.heroLine)}</p>
+          </div>
+          <div class="hero-bottom">
+            <a href="#about" class="eyebrow scroll-link"><span class="scroll-glyph" aria-hidden="true">↓</span>${escape(copy.discover)}</a>
+            <span class="eyebrow location">${escape(copy.place)}</span>
+          </div>
         </div>
       </div>
     </section>`;

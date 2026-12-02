@@ -2,10 +2,12 @@ const page = document.documentElement;
 const header = document.querySelector('.masthead');
 const nav = document.querySelector('#site-nav');
 const menu = document.querySelector('.menu-toggle');
-const mobile = matchMedia('(max-width: 800px)');
+const mobile = matchMedia('(max-width: 1050px)');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const hero = document.querySelector('.hero');
-const artwork = hero.querySelector('.hero-art-inner');
+const stage = hero.querySelector('.hero-stage');
+const heroCopy = hero.querySelector('.hero-copy');
+const heroFooter = hero.querySelector('.hero-bottom');
 const navLinks = [...nav.querySelectorAll('a')];
 const sections = navLinks.map((link) => document.getElementById(link.hash.slice(1)));
 
@@ -41,8 +43,7 @@ document.addEventListener('click', (event) => {
 mobile.addEventListener('change', () => toggleMenu(false));
 page.classList.add('enhanced');
 
-const languagePicker = document.querySelector('.language-picker');
-const languageLinks = [...languagePicker.querySelectorAll('[data-language]')];
+const languageLinks = [...document.querySelectorAll('[data-language]')];
 
 function updateLanguageLink() {
   const id = location.hash.slice(1);
@@ -53,15 +54,41 @@ function updateLanguageLink() {
 updateLanguageLink();
 addEventListener('hashchange', updateLanguageLink);
 
-languagePicker.addEventListener('keydown', (event) => {
-  if (event.key !== 'Escape' || !languagePicker.open) return;
-  languagePicker.open = false;
-  languagePicker.querySelector('summary').focus();
-});
+function phase(progress, start, end) {
+  const fraction = Math.max(0, Math.min(1, (progress - start) / (end - start)));
+  return fraction * fraction * (3 - 2 * fraction);
+}
 
-document.addEventListener('click', (event) => {
-  if (!languagePicker.contains(event.target)) languagePicker.open = false;
-});
+let lastHeroProgress;
+
+function updateHero(scroll) {
+  if (reducedMotion.matches) return;
+
+  const travel = hero.offsetHeight - stage.offsetHeight;
+  const progress = travel > 0 ? Math.min(1, scroll / travel) : 0;
+  if (progress === lastHeroProgress) return;
+  lastHeroProgress = progress;
+  const exit = phase(progress, .04, .42);
+  const line = phase(progress, .33, .56) * (1 - phase(progress, .71, .94));
+  hero.style.setProperty('--scene-progress', phase(progress, 0, 1));
+  hero.style.setProperty('--hero-exit', exit);
+  hero.style.setProperty('--hero-line', line);
+  hero.style.setProperty('--hero-handoff', phase(progress, .76, 1));
+  heroCopy.toggleAttribute('data-away', exit > .97);
+  heroFooter.toggleAttribute('data-away', exit > .97);
+}
+
+function syncMotion() {
+  page.classList.toggle('has-scroll-scene', !reducedMotion.matches);
+  if (reducedMotion.matches) {
+    lastHeroProgress = undefined;
+    hero.removeAttribute('style');
+    heroCopy.removeAttribute('data-away');
+    heroFooter.removeAttribute('data-away');
+  }
+}
+
+syncMotion();
 
 let currentLink;
 let framePending = false;
@@ -74,7 +101,8 @@ function updateScrollState() {
   let nextLink;
 
   header.style.setProperty('--progress', maximum > 0 ? Math.min(scroll / maximum, 1) : 0);
-  artwork.style.setProperty('--art-shift', reducedMotion.matches ? '0px' : `${Math.min(scroll * .075, hero.offsetHeight * .044)}px`);
+  header.toggleAttribute('data-scrolled', scroll > 18);
+  updateHero(scroll);
 
   for (const [index, section] of sections.entries()) {
     if (section.getBoundingClientRect().top <= probe) nextLink = navLinks[index];
@@ -96,7 +124,10 @@ function requestScrollUpdate() {
 
 addEventListener('scroll', requestScrollUpdate, { passive: true });
 addEventListener('resize', requestScrollUpdate);
-reducedMotion.addEventListener('change', requestScrollUpdate);
+reducedMotion.addEventListener('change', () => {
+  syncMotion();
+  requestScrollUpdate();
+});
 new ResizeObserver(requestScrollUpdate).observe(document.body);
 updateScrollState();
 
